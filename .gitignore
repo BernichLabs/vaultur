@@ -9,4 +9,4 @@ dist/
 coverage/
 test-results/
 public/web-vault/
-wrangler.deploy.jsonc
+# wrangler.deploy.jsonc is committed in this fork (BernichLabs deployment config)
